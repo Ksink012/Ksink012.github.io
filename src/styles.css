@@ -3046,12 +3046,17 @@ html.has-theme .nav-scrolled {
 
 .scene-index {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 10px;
+  gap: 4px 10px;
   margin-bottom: clamp(18px, 3vh, 32px);
   font-family: var(--font-mono);
   font-size: 13px;
   letter-spacing: 0.06em;
+}
+
+.scene-index > span {
+  white-space: nowrap;
 }
 
 .scene-index > span:first-child {
@@ -3066,6 +3071,7 @@ html.has-theme .nav-scrolled {
 
 .scene-client {
   margin-left: 12px;
+  white-space: normal !important;
 }
 
 .scene-title {
