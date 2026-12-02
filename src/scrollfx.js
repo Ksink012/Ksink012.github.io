@@ -126,8 +126,11 @@ export function splitWords(text) {
     const em = chunk.startsWith('*') && chunk.endsWith('*')
     const body = em ? chunk.slice(1, -1) : chunk
     // CJK: 1–2 characters per token with trailing punctuation attached (no line starts with 、，。); Latin: per word
+    // CJK: break only after punctuation so words stay whole; very long clauses are chunked so they can still wrap
     const tokens = /[㐀-鿿]/.test(body)
-      ? body.match(/[“‘（「『]?[㐀-鿿]{1,2}[、，。！？：；）」』”’…—]*|[^㐀-鿿、，。！？：；）」』”’…—]+[、，。！？：；）」』”’…—]*|[、，。！？：；）」』”’…—]+/g)
+      ? (body.match(/[^、，。！？：；）」』”…]+[、，。！？：；）」』”…]*|[、，。！？：；）」』”…]+/g) || []).flatMap((clause) =>
+          clause.length > 9 ? clause.match(/[㐀-鿿]{1,4}[、，。！？：；）」』”…]*|[^㐀-鿿]+/g) || [clause] : [clause],
+        )
       : body.split(/(\s+)/)
     tokens.forEach((tok) => {
       if (!tok) return

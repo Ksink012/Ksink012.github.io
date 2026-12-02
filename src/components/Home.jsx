@@ -219,7 +219,7 @@ function Archive() {
           items={open.images.map((src) => ({ src: asset(src) }))}
           title={t(open.title)}
           subtitle={t(open.description)}
-          link={{ href: open.url, label: t(ui.gallery.source) }}
+          link={open.url ? { href: open.url, label: t(ui.gallery.source) } : undefined}
           onClose={() => setOpen(null)}
         />
       )}

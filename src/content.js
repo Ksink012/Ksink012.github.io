@@ -15,13 +15,12 @@
 export const site = {
   name: 'Suzy Yifei Liu',
   short: 'Suzy',
-  email: 'yifeil29@uw.edu',
+  email: 'yifeil001122@gmail.com',
   location: { en: 'Seattle area', zh: '西雅图地区' }, // TODO: 确认城市
-  availability: { en: 'Open to new opportunities', zh: '正在寻找新机会' },
+  availability: { en: 'Looking for UI/UX roles', zh: '在找 UI/UX 的工作' },
   socials: [
+    { label: 'LinkedIn', href: '' }, // TODO: 填上 LinkedIn 链接后才会显示
     { label: 'GitHub', href: 'https://github.com/YifeiL1122' },
-    { label: 'Instagram', href: 'https://www.instagram.com/liu_s012/' },
-    { label: 'LinkedIn', href: '' }, // TODO: 填上链接后才会显示
     { label: 'Résumé', href: '' }, // TODO
   ],
 }
@@ -34,53 +33,53 @@ export const ui = {
     contact: { en: 'Contact', zh: '联系' },
   },
   hero: {
-    kicker: { en: 'UI/UX · Visual communication · Creative technology', zh: 'UI/UX · 视觉传达 · 创意技术' },
+    kicker: { en: 'UI/UX designer', zh: 'UI/UX 设计师' },
     // *星号* 包住的词会用衬线斜体强调
     title: {
-      en: 'A visual mind *with* a builder’s instinct.',
-      zh: '用视觉思考，*用代码*实现。',
+      en: 'I’m Suzy. I design screens, *then* I build them.',
+      zh: '我是 Suzy，做界面设计，*也*自己写代码。',
     },
     intro: {
-      en: 'I’m Suzy. I explore ideas through type, images, objects and code — from the printed page to interfaces, services and hardware you can hold.',
-      zh: '我是 Suzy。我在字体、图像、物件与代码之间探索 —— 从印刷页面，到界面、服务系统，再到可以握在手里的硬件。',
+      en: 'I studied visual communication at SAIC. These days I mostly do UI/UX, plus print work and the occasional hardware project. Most things below started as a sketch and ended up as something you can click, hold or flip through.',
+      zh: '本科在芝加哥艺术学院读视觉传达，现在主要做 UI/UX，也做印刷品，偶尔做点硬件。下面这些项目大多从一张草图开始，最后变成了能点、能拿在手里、能翻的东西。',
     },
-    ctaWork: { en: 'See selected work', zh: '查看精选作品' },
-    ctaContact: { en: 'Get in touch', zh: '联系我' },
+    ctaWork: { en: 'See work', zh: '看作品' },
+    ctaContact: { en: 'Say hi', zh: '打个招呼' },
   },
   work: {
-    label: { en: 'Selected work', zh: '精选作品' },
-    title: { en: 'Systems, products *and* objects I helped shape.', zh: '我参与塑造的系统、产品*与*物件。' },
+    label: { en: 'Selected work', zh: '作品' },
+    title: { en: 'Things I’ve worked on lately.', zh: '最近在做的东西。' },
     all: { en: 'All', zh: '全部' },
-    view: { en: 'Read case study', zh: '查看案例' },
-    pending: { en: 'Details coming', zh: '资料待补' },
+    view: { en: 'Read the case study', zh: '看详细过程' },
+    pending: { en: 'Write-up coming', zh: '还在整理' },
   },
   archive: {
-    label: { en: 'Visual archive', zh: '视觉作品' },
-    title: { en: 'Type, books, posters *and* photographs.', zh: '字体、书籍、海报*与*摄影。' },
+    label: { en: 'Visual work', zh: '视觉作品' },
+    title: { en: 'Books, type, posters, photos.', zh: '书、字、海报，还有照片。' },
     open: { en: 'Open gallery', zh: '打开图集' },
     images: { en: 'images', zh: '张' },
     all: { en: 'All', zh: '全部' },
   },
   tools: {
-    label: { en: 'Code & tools', zh: '代码与小工具' },
-    title: { en: 'Small tools, built to be used.', zh: '把好奇心写成可以用的小工具。' },
-    repo: { en: 'View on GitHub', zh: '在 GitHub 查看' },
+    label: { en: 'Side projects', zh: '小工具' },
+    title: { en: 'Small tools I made for myself and friends.', zh: '给自己和朋友写的小工具。' },
+    repo: { en: 'View on GitHub', zh: '去 GitHub 看' },
   },
   case: {
     back: { en: 'All work', zh: '全部作品' },
     overview: { en: 'Overview', zh: '概览' },
-    challenge: { en: 'The challenge', zh: '问题' },
-    approach: { en: 'Key decisions', zh: '关键决策' },
-    tradeoff: { en: 'Trade-off', zh: '取舍' },
+    challenge: { en: 'The problem', zh: '问题' },
+    approach: { en: 'Decisions', zh: '几个决定' },
+    tradeoff: { en: 'Trade-off', zh: '代价' },
     flow: { en: 'How it works', zh: '流程' },
-    system: { en: 'System', zh: '系统组成' },
-    gallery: { en: 'Gallery', zh: '图集' },
-    learned: { en: 'What I learned', zh: '收获' },
-    links: { en: 'Links', zh: '相关链接' },
+    system: { en: 'Parts', zh: '组成' },
+    gallery: { en: 'Images', zh: '图片' },
+    learned: { en: 'What I took away', zh: '收获' },
+    links: { en: 'Links', zh: '链接' },
     next: { en: 'Next project', zh: '下一个项目' },
     pendingNote: {
-      en: 'This case study is still being written — role details and images are on the way.',
-      zh: '这个案例还在整理中，个人职责和图片资料稍后补充。',
+      en: 'Still writing this one up. More details and images soon.',
+      zh: '这个项目还在整理，图片和细节晚点补上。',
     },
   },
   gallery: {
@@ -90,27 +89,27 @@ export const ui = {
     source: { en: 'Original project page', zh: '原作品页面' },
   },
   capabilities: {
-    label: { en: 'What I do', zh: '我能做什么' },
-    title: { en: 'Different mediums. *The same* curiosity.', zh: '不同的媒介，*同样的*好奇心。' },
+    label: { en: 'What I do', zh: '我做什么' },
+    title: { en: 'Roughly three things.', zh: '大概是这三件事。' },
   },
   experience: {
     label: { en: 'Experience', zh: '经历' },
-    title: { en: 'Where I have been working.', zh: '我的经历。' },
+    title: { en: 'Where I’ve been.', zh: '去过的地方。' },
   },
   about: {
     label: { en: 'About', zh: '关于我' },
-    principlesTitle: { en: 'How I work', zh: '我的工作方式' },
+    principlesTitle: { en: 'A few habits', zh: '几个习惯' },
   },
   contact: {
     label: { en: 'Contact', zh: '联系' },
-    title: { en: 'Have an idea in mind? *Let’s talk.*', zh: '有想法要落地？*聊聊吧。*' },
+    title: { en: 'Want to work together? *Email me.*', zh: '想一起做点什么？*发邮件给我。*' },
     me: { en: 'Contact me', zh: '联系我' },
     copy: { en: 'Copy email', zh: '复制邮箱' },
-    copied: { en: 'Copied!', zh: '已复制！' },
-    reply: { en: 'The fastest way to reach me is email.', zh: '邮件是联系我最快的方式。' },
+    copied: { en: 'Copied', zh: '已复制' },
+    reply: { en: 'Email is the quickest way to reach me.', zh: '邮件找我最快。' },
   },
   footer: {
-    built: { en: 'Designed & built with React and WebGL.', zh: '使用 React 与 WebGL 设计并开发。' },
+    built: { en: 'Built with React and WebGL.', zh: '用 React 和 WebGL 做的。' },
     top: { en: 'Back to top', zh: '回到顶部' },
   },
 }
@@ -138,8 +137,8 @@ export const projects = [
     title: { en: 'T-Ads on 5G Gateway', zh: 'T-Ads 5G 网关广告服务' },
     client: { en: 'T-Mobile collaboration', zh: 'T-Mobile 合作项目' },
     summary: {
-      en: 'A student-team collaboration with T-Mobile: a local advertising service that takes small businesses’ offers from a merchant platform to 5G Home Internet gateway screens.',
-      zh: '学生团队与 T-Mobile 的合作：一套面向本地中小商家的广告服务，把商家的优惠从平台送到 5G 家庭网关屏幕上。',
+      en: "A student project with T-Mobile: letting local shops run ads on the screens of 5G Home Internet gateways. I worked on the bidding flow and the merchant dashboard.",
+      zh: "和 T-Mobile 合作的学生项目：让附近的小店把广告投到 5G 家庭网关的屏幕上。我负责竞价流程和商家后台。",
     },
     tags: ['UI/UX', 'Service design', 'Merchant dashboard'],
     facts: [
@@ -149,43 +148,28 @@ export const projects = [
       { label: { en: 'Deliverables', zh: '交付' }, value: { en: 'Integrated prototype, demo video, final poster', zh: '集成原型、演示视频、最终海报' } },
     ],
     challenge: {
-      en: 'How could an existing home-internet gateway screen become more useful? The team explored a service connecting small local businesses with nearby households — within the limits of a tiny screen and the operational work a real ad pipeline needs.',
-      zh: '已有的家庭网关屏幕，怎样才能更有用？团队探索了一项把本地中小商家与附近家庭连接起来的服务 —— 同时要面对小屏幕的限制，以及真实广告链路需要的运营工作。',
+      en: "The gateway already sits in people’s homes, and it has a small screen. We wanted to see if that screen could show offers from shops nearby, and what a shop owner would need to set up a campaign without help.",
+      zh: "网关本来就放在用户家里，自带一块小屏幕。我们想试试这块屏能不能放附近小店的优惠，以及一个店主想自己投一次广告，需要哪些东西。",
     },
     sections: [
       {
-        heading: { en: 'Research and reframing', zh: '调研与方向收敛' },
-        body: {
-          en: 'User interviews, market analysis and conversations with the sponsor, T-Mobile Tuesdays and the T-Ads team moved the direction from “content on a small screen” toward a manageable advertising pipeline with a clear merchant-facing experience.',
-          zh: '用户访谈、市场分析，以及与合作方、T-Mobile Tuesdays 和 T-Ads 团队的讨论，让方向从“小屏幕上的内容”逐步收敛为一条可管理的广告链路，以及清晰的商家体验。',
-        },
+        heading: { en: "Narrowing it down", zh: "怎么定下来的" },
+        body: { en: "We interviewed users, looked at the market and met with T-Mobile Tuesdays and the T-Ads team. The idea moved from “content on a small screen” to an ad pipeline that merchants could actually run.", zh: "我们做了用户访谈、看了市场，也和 T-Mobile Tuesdays、T-Ads 团队聊过。方向从“在小屏幕上放内容”，慢慢变成了一条商家自己能操作的广告流程。" },
       },
       {
-        heading: { en: 'My contribution', zh: '我的贡献' },
-        body: {
-          en: 'Within the student team I owned UI/UX design and user-flow mapping. The subsystem plan names my area as Bidding UX & Merchant Dashboard: turning merchant inputs — budget, time slot, ZIP code, creative — into results and visual feedback a shop owner can understand.',
-          zh: '我在学生团队中负责 UI/UX 设计与用户流程梳理。子系统分工中，我的部分是竞价体验与商家看板：把预算、时段、邮编和创意素材这些商家输入，转化为店主看得懂的结果和可视化反馈。',
-        },
+        heading: { en: "My part", zh: "我做的部分" },
+        body: { en: "I handled UI/UX and mapped the user flows. In the team split, I owned the bidding experience and the merchant dashboard: a shop owner enters a budget, time slots, ZIP codes and the ad itself, and the dashboard shows them what happened.", zh: "我负责 UI/UX 和用户流程。按团队分工，竞价体验和商家后台归我：店主填预算、时段、邮编和广告内容，后台告诉他投放的情况。" },
       },
     ],
     decisions: [
       {
-        title: { en: 'Separate who does what', zh: '按角色拆开任务' },
-        body: {
-          en: 'I split the merchant’s creation and campaign tasks from the administrator’s review tasks, and made the hand-off to the gateway and the customer explicit in the flow.',
-          zh: '把商家的广告创作与投放任务、管理员的审核任务分开梳理，并在流程中明确交接到网关和消费者的环节。',
-        },
+        title: { en: "Split the flow by role", zh: "按角色拆流程" },
+        body: { en: "Merchants make and pay for ads, an admin reviews them, the gateway shows them, and customers scan. I drew each role’s steps separately so the hand-offs were easy to see.", zh: "商家做广告、付钱，管理员审核，网关展示，顾客扫码。我把每个角色的步骤分开画，交接的地方就一目了然。" },
       },
       {
-        title: { en: 'Feedback over raw numbers', zh: '用反馈代替原始数字' },
-        body: {
-          en: 'The merchant dashboard leans on visual feedback so owners can read campaign activity without parsing bidding figures.',
-          zh: '商家看板以可视化反馈为主，让店主不用研究竞价数字也能理解投放情况。',
-        },
-        tradeoff: {
-          en: 'Dashboard values in the prototype are sample data, not measured commercial results.',
-          zh: '原型看板中的数值为演示数据，不代表实际商业效果。',
-        },
+        title: { en: "Pictures before numbers", zh: "先给图，再给数字" },
+        body: { en: "Shop owners aren’t ad buyers, so the dashboard leads with simple charts instead of bidding figures.", zh: "店主不是专业投放人员，所以后台先给简单的图，不先给竞价数字。" },
+        tradeoff: { en: "The numbers in the prototype dashboard are sample data, not real results.", zh: "原型里的数据是演示用的，不是真实结果。" },
       },
     ],
     flow: [
@@ -230,8 +214,8 @@ export const projects = [
     title: { en: 'LUCA BUBU', zh: 'LUCA BUBU' },
     client: { en: 'Pet Trail Explorer · TECHIN 510', zh: '宠物步道探索 · TECHIN 510' },
     summary: {
-      en: 'A pet-friendly trail map for Bellevue with a social “Team Up” feature for organising group dog walks. “Find your next favorite walk — tails welcome.”',
-      zh: '面向 Bellevue 的宠物友好步道地图，加上可以组织集体遛狗的“Team Up”社交功能。“找到下一条最爱的散步路线 —— 欢迎带上尾巴。”',
+      en: "A map of dog-friendly trails and parks in Bellevue, with a “Team Up” feature for group walks. I designed and built it myself.",
+      zh: "Bellevue 的狗狗友好步道和公园地图，还能用“Team Up”约人一起遛狗。从设计到开发都是我一个人做的。",
     },
     tags: ['React', 'TypeScript', 'Google Maps', 'UX'],
     facts: [
@@ -240,50 +224,32 @@ export const projects = [
       { label: { en: 'Stack', zh: '技术' }, value: { en: 'React, TypeScript, Google Maps & Places API', zh: 'React、TypeScript、Google Maps 与 Places API' } },
     ],
     challenge: {
-      en: 'Pet owners — especially people new to the area — have no single place to see which parks and paths welcome pets, where leashes are required, and where to find water, shade or a bathroom along the way. And walking alone is less fun than walking with other dogs.',
-      zh: '宠物主人，尤其是刚搬来的人，没有一个地方能同时看到：哪些公园和步道欢迎宠物、哪里必须牵绳、沿途哪里有饮水点、树荫或卫生间。而且一个人遛狗，远没有和别的狗狗一起有意思。',
+      en: "If you just moved to Bellevue with a dog, it’s hard to find out which parks allow dogs, where they need a leash, and where there’s water or shade. And walking alone gets boring.",
+      zh: "刚搬到 Bellevue、还带着狗的话，很难查到哪些公园能进狗、哪里要牵绳、哪里有水和树荫。而且一个人遛狗也挺无聊的。",
     },
     sections: [
       {
-        heading: { en: 'Who it is for', zh: '目标用户' },
-        body: {
-          en: 'New dog owners, busy pet parents looking for a quick walk, seniors and families who need safe flat paths, dog walkers and pet sitters, and visitors exploring Bellevue with their pets.',
-          zh: '刚养狗的新手、想找近处快速遛弯的忙碌宠物主人、需要平坦安全路线的老人和家庭、遛狗师与宠物看护，以及带宠物游览 Bellevue 的访客。',
-        },
+        heading: { en: "Who it’s for", zh: "给谁用" },
+        body: { en: "New dog owners, busy people who want a quick walk nearby, older people and families who need flat, safe paths, dog walkers, and visitors traveling with pets.", zh: "刚养狗的人、只想在附近快速遛一圈的上班族、需要平坦安全路线的老人和家庭、遛狗师，还有带着宠物来玩的游客。" },
       },
     ],
     decisions: [
       {
-        title: { en: 'Map and list, side by side', zh: '地图与列表并排' },
-        body: {
-          en: 'Parks appear as paw-print markers on a Google Map next to a card list sorted by distance, so choosing a walk never means switching views.',
-          zh: '公园以爪印标记显示在 Google 地图上，旁边是按距离排序的卡片列表，选路线不用来回切换页面。',
-        },
+        title: { en: "Map and list on one screen", zh: "地图和列表放在一屏" },
+        body: { en: "Parks show up as paw markers on a Google Map, with a list next to it sorted by distance. You don’t have to switch views to pick a walk.", zh: "公园在 Google 地图上用爪印标出来，旁边是按距离排的列表，挑路线不用来回切。" },
       },
       {
-        title: { en: '“Team Up” for group walks', zh: '用“Team Up”组织集体遛狗' },
-        body: {
-          en: 'Owners create or join walking teams by park and dog size (small / large). Each team card shows members, the next meet-up and its own message board, and the map highlights every park with an active team.',
-          zh: '主人可以按公园和狗狗体型（小型 / 大型）创建或加入遛狗小队。每张小队卡片显示成员、下次见面时间和独立留言板，地图上会高亮所有有活跃小队的公园。',
-        },
-        tradeoff: {
-          en: 'Teams, messages and accounts live in the browser (localStorage) for the prototype; a backend is the next step.',
-          zh: '原型阶段小队、留言和账号都存在浏览器本地（localStorage），下一步需要接入后端。',
-        },
+        title: { en: "Team Up for group walks", zh: "用 Team Up 约人遛狗" },
+        body: { en: "You can start or join a walking group by park and dog size. Each group has its members, the next meet-up and its own message board, and the map marks parks with an active group.", zh: "可以按公园和狗狗大小建群或加群。每个群有成员、下次见面的时间和自己的留言板，地图上会标出有活跃群的公园。" },
+        tradeoff: { en: "For now, groups, messages and accounts are saved in the browser. A real backend is next.", zh: "目前群、留言和账号都存在浏览器里，下一步要接后端。" },
       },
       {
-        title: { en: 'A warm, character-led identity', zh: '温暖、有角色感的视觉' },
-        body: {
-          en: 'A brown-and-beige palette, Oswald and Quicksand type, paw-print markers and two dog mascots make a utility map feel friendly.',
-          zh: '棕米色调、Oswald 与 Quicksand 字体、爪印标记和两只狗狗吉祥物，让一张实用地图变得亲切。',
-        },
+        title: { en: "Make a map feel friendly", zh: "让地图有点温度" },
+        body: { en: "Brown and beige, Oswald and Quicksand for type, paw-print markers and two dog mascots.", zh: "棕色和米色、Oswald 和 Quicksand 两款字体、爪印标记，再加两只狗狗吉祥物。" },
       },
       {
-        title: { en: 'Trust and privacy as constraints', zh: '把可信与隐私当作约束' },
-        body: {
-          en: 'The brief requires verified public trail data, ADA accessibility information where available, and no personal tracking unless the user opts in.',
-          zh: '项目要求只使用经过核实的公共步道数据，尽量提供无障碍信息，未经用户同意不做任何个人追踪。',
-        },
+        title: { en: "Privacy rules from the brief", zh: "项目要求里的隐私规则" },
+        body: { en: "Only verified public trail data, accessibility info where it exists, and no tracking unless the user opts in.", zh: "只用核实过的公开步道数据，有无障碍信息就标出来，用户不同意就不做任何追踪。" },
       },
     ],
     gallery: [
@@ -307,8 +273,8 @@ export const projects = [
     title: { en: 'Catan Assistant', zh: 'Catan 桌游助手' },
     client: { en: 'TECHIN 514 · hardware prototype', zh: 'TECHIN 514 · 硬件原型' },
     summary: {
-      en: 'A tabletop device for Settlers of Catan: one button rolls the dice, a wheel sets the robber’s position, and LEDs plus a screen show which tiles produce resources this round.',
-      zh: '为《卡坦岛》设计的桌面设备：一个按钮掷骰子，一个旋钮设置强盗位置，LED 和屏幕实时显示本回合哪些地块产出资源。',
+      en: "A box for playing Catan. Press the button to roll, turn the knob to move the robber, and the lights and screen show which tiles pay out.",
+      zh: "玩《卡坦岛》用的小盒子：按按钮掷骰子，转旋钮挪强盗，灯和屏幕会告诉你这回合哪些地块出资源。",
     },
     tags: ['ESP32', 'Physical computing', 'Interaction design'],
     facts: [
@@ -318,34 +284,22 @@ export const projects = [
       { label: { en: 'My role', zh: '我的职责' }, value: { en: 'Concept, interaction & system design', zh: '概念、交互与系统设计' } }, // TODO: 确认
     ],
     challenge: {
-      en: 'Every Catan turn repeats the same bookkeeping: roll, add up, find every tile with that number, skip the one the robber is on, hand out resources. It slows the game and pulls players out of it.',
-      zh: '《卡坦岛》每一回合都在重复同样的记账：掷骰、相加、找出所有对应数字的地块、跳过被强盗占领的那块、再分资源。这拖慢了游戏，也让人出戏。',
+      en: "Every turn in Catan is the same bookkeeping: roll, add, find every tile with that number, skip the robber, hand out cards. It slows the game down.",
+      zh: "《卡坦岛》每一回合都在做同样的账：掷骰、加点数、找出对应数字的地块、跳过强盗那块、再发牌。游戏节奏一下就慢了。",
     },
     decisions: [
       {
-        title: { en: 'One central button', zh: '一个居中的主按钮' },
-        body: {
-          en: 'The roll is the heartbeat of the game, so it gets the biggest, most central control. The ESP32 generates the 2–12 result.',
-          zh: '掷骰是游戏的节拍，所以给它最大、最居中的按钮，由 ESP32 生成 2–12 的点数。',
-        },
+        title: { en: "One big button in the middle", zh: "中间一个大按钮" },
+        body: { en: "Rolling happens every turn, so it gets the biggest control. The ESP32 picks the number.", zh: "每回合都要掷骰子，所以给它最大的按钮，点数由 ESP32 生成。" },
       },
       {
-        title: { en: 'A physical wheel for the robber', zh: '用实体旋钮设置强盗' },
-        body: {
-          en: 'Players flick a rotary encoder to the robber’s tile, keeping the interaction tactile and at the table instead of on a phone.',
-          zh: '玩家拨动旋转编码器到强盗所在地块，交互保持在桌面上、可以触摸，而不是去看手机。',
-        },
+        title: { en: "A knob for the robber", zh: "用旋钮挪强盗" },
+        body: { en: "You turn a rotary encoder to the robber’s tile, so everything stays on the table instead of on a phone.", zh: "转动旋钮把强盗挪到对应地块，所有操作都在桌上，不用看手机。" },
       },
       {
-        title: { en: 'Read the board once', zh: '开局只识别一次棋盘' },
-        body: {
-          en: 'A camera captures the tile layout at the start of the game, so the device knows which tiles to light for every roll.',
-          zh: '开局时摄像头拍下地块布局，之后每次掷骰设备都知道该点亮哪些地块。',
-        },
-        tradeoff: {
-          en: 'Image recognition adds cost and complexity; manual input stays available as a fallback.',
-          zh: '图像识别增加了成本和复杂度，所以保留手动输入作为备选。',
-        },
+        title: { en: "Read the board once", zh: "开局拍一次棋盘" },
+        body: { en: "A camera takes a picture of the board at the start, so the box knows which tiles to light up after every roll.", zh: "开局时摄像头拍一下棋盘，之后每次掷骰子，盒子都知道该点亮哪几块。" },
+        tradeoff: { en: "Image recognition adds cost and more things that can break, so manual input stays as a backup.", zh: "图像识别会加成本，也多了出错的地方，所以保留手动输入当备用。" },
       },
     ],
     system: [
@@ -371,8 +325,8 @@ export const projects = [
     title: { en: 'Hydration Tracker', zh: '喝水记录器' },
     client: { en: 'TECHIN 514 · physical computing', zh: 'TECHIN 514 · 硬件交互' },
     summary: {
-      en: 'A sensing water bottle companion: it measures the water level, counts every refill, sends the daily total to a phone over Bluetooth and shows progress on a physical needle gauge.',
-      zh: '一个会感应的水瓶伴侣：测量水位、记录每次续水，通过蓝牙把每日饮水量发到手机，并用实体指针表盘显示进度。',
+      en: "A desk water tracker. It reads the water level, counts refills, sends the day’s total to a phone over Bluetooth, and moves a needle on a small gauge.",
+      zh: "放在桌上的喝水记录器：读水位、记续水次数，用蓝牙把当天的总量发到手机，还会转动一个小表盘上的指针。",
     },
     tags: ['ESP32', 'BLE', 'Sensor calibration', 'Stepper gauge'],
     facts: [
@@ -382,38 +336,23 @@ export const projects = [
       { label: { en: 'Firmware', zh: '固件' }, value: { en: 'C++ · PlatformIO', zh: 'C++ · PlatformIO' } },
     ],
     challenge: {
-      en: 'Most of us have no idea how much water we actually drink in a day. Apps rely on remembering to log it. I wanted the bottle setup itself to notice — and to show progress somewhere you glance at without unlocking a phone.',
-      zh: '大多数人并不知道自己一天到底喝了多少水，而记录类 App 要靠自己记得去打卡。我希望由设备自己察觉 —— 并把进度放在一个不用解锁手机、抬眼就能看到的地方。',
+      en: "Most people don’t know how much water they drink in a day, and logging it in an app means remembering to log it. I wanted the device to notice on its own and show progress somewhere you can see without picking up your phone.",
+      zh: "大多数人不知道自己一天喝了多少水，用 App 记又得记得去记。我想让设备自己察觉，再把进度显示在不用拿起手机就能看到的地方。",
     },
     decisions: [
       {
-        title: { en: 'Calibrate the sensor in three points', zh: '三点分段校准传感器' },
-        body: {
-          en: 'The resistive sensor is not linear, so I measured it dry, at 5 inches and fully submerged at 7 inches, and map between them piecewise. Each reading averages ten samples to smooth out noise.',
-          zh: '电阻式传感器不是线性的，所以我分别在干燥、5 英寸和 7 英寸完全浸没时测量电阻，在三点之间分段换算水深；每次读数取 10 次采样平均来降低噪声。',
-        },
-        tradeoff: {
-          en: 'Calibration is specific to this sensor and container; a new setup needs re-measuring.',
-          zh: '校准值只适用于这个传感器和容器，换设备需要重新测量。',
-        },
+        title: { en: "Calibrate at three points", zh: "三点校准" },
+        body: { en: "The sensor isn’t linear, so I measured it dry, at 5 inches and fully under at 7 inches, and map between those. Each reading averages ten samples.", zh: "这个传感器读数不是线性的，所以我分别测了干的、5 英寸和 7 英寸全泡在水里三种情况，在中间分段换算。每次读数取 10 次平均。" },
+        tradeoff: { en: "The numbers only fit this sensor and this container. A different setup needs new measurements.", zh: "这组数只适用于这个传感器和这个容器，换了就得重新测。" },
       },
       {
-        title: { en: 'Count refills, not sips', zh: '记录续水，而不是每一口' },
-        body: {
-          en: 'A threshold with rising-edge detection treats each refill as one bottle (500 ml) and adds it to the daily total — a robust signal that ignores sloshing and tilting.',
-          zh: '用阈值加上升沿检测，把每次续满记作一瓶（500 ml）累加到当日总量 —— 这个信号很稳定，不会被晃动和倾斜干扰。',
-        },
-        tradeoff: {
-          en: 'Partial refills are not measured precisely.',
-          zh: '没有续满的情况无法精确计量。',
-        },
+        title: { en: "Count refills, not sips", zh: "记续水，不记每一口" },
+        body: { en: "When the level crosses a threshold on the way up, that counts as one refill, or 500 ml. Sloshing and tilting don’t set it off.", zh: "水位往上越过阈值就算续了一瓶，记 500 ml，晃动和倾斜不会误触发。" },
+        tradeoff: { en: "Partial refills aren’t measured accurately.", zh: "没加满的情况算不准。" },
       },
       {
-        title: { en: 'Bluetooth to the phone, a needle on the desk', zh: '蓝牙同步手机，指针留在桌面' },
-        body: {
-          en: 'The device advertises as “WaterTracker” and notifies connected phones whenever the total changes. On the desk, an X27-168 automotive gauge stepper turns a needle — progress you can read from across the room.',
-          zh: '设备以“WaterTracker”名称广播蓝牙，总量变化时通知已连接的手机；桌面上，一个 X27-168 汽车仪表步进电机驱动指针，隔着房间也能看懂进度。',
-        },
+        title: { en: "Bluetooth for the phone, a needle for the desk", zh: "手机用蓝牙，桌上用指针" },
+        body: { en: "The device shows up as “WaterTracker” and updates connected phones when the total changes. On the desk, an X27-168 gauge motor turns a needle you can read from across the room.", zh: "设备的蓝牙名是“WaterTracker”，总量一变就通知已连接的手机。桌上那个指针由 X27-168 仪表电机驱动，隔着房间也看得清。" },
       },
     ],
     system: [
@@ -439,8 +378,8 @@ export const projects = [
     title: { en: 'Windless Chime', zh: '无风风铃' },
     client: { en: 'TECHIN 515 · team of four', zh: 'TECHIN 515 · 四人团队' },
     summary: {
-      en: 'A wind chime that rings without wind. Sensor nodes and a camera feed ESP32 boards; a trained gesture model lets you play the chime with your hand — rock strikes once, paper twice.',
-      zh: '一个不需要风也会响的风铃。传感器节点和摄像头连接 ESP32；训练好的手势模型让你用手“演奏”风铃 —— 石头敲一下，布敲两下。',
+      en: "A wind chime you can play without wind. A camera watches your hand: rock rings it once, paper twice. Team of four; I trained the gesture model and wrote the motor and camera trigger code.",
+      zh: "一个没有风也能响的风铃。摄像头看你的手势：出石头敲一下，出布敲两下。四人小组项目，我负责训练手势模型，以及电机和摄像头的触发代码。",
     },
     tags: ['ESP32-S3', 'Gesture recognition', 'TensorFlow Lite', 'ESP-NOW'],
     facts: [
@@ -450,43 +389,28 @@ export const projects = [
       { label: { en: 'Course', zh: '课程' }, value: { en: 'TECHIN 515', zh: 'TECHIN 515' } },
     ],
     challenge: {
-      en: 'A wind chime only speaks when the weather lets it. The team asked what it would take for a chime to respond indoors — to wind measured elsewhere, and to people — while staying calm, wireless and self-contained.',
-      zh: '风铃只有在有风的时候才会响。团队想知道：怎样让风铃在室内也能回应 —— 回应别处测到的风，也回应人 —— 同时保持安静、无线、一体化。',
+      en: "A chime only rings when there’s wind. We wanted one that works indoors, reacting to wind measured outside and to people in the room.",
+      zh: "风铃只有起风才会响。我们想做一个放在室内也能响的：能对室外测到的风有反应，也能对屋里的人有反应。",
     },
     sections: [
       {
-        heading: { en: 'My contribution', zh: '我的贡献' },
-        body: {
-          en: 'I trained the gesture-recognition model and wrote the code that turns a recognised gesture into a camera-triggered motor strike. Teammates led PCB design and coordination (Chunzhi Zheng), enclosure design (Yu Shi) and sensor-data integration and trigger logic (Shiyi Chen).',
-          zh: '我负责训练手势识别模型，并编写把识别结果转化为摄像头触发、电机敲击的代码。队友分别负责 PCB 设计与项目协调（Chunzhi Zheng）、外壳设计（Yu Shi），以及传感器数据整合与触发逻辑（Shiyi Chen）。',
-        },
+        heading: { en: "My part", zh: "我做的部分" },
+        body: { en: "I trained the gesture model and wrote the code that turns a recognized gesture into a motor strike, triggered by the camera. Chunzhi Zheng did the PCB and kept the project on track, Yu Shi designed the enclosures, and Shiyi Chen handled the sensor data and trigger logic.", zh: "我训练了手势识别模型，写了从“认出手势”到“电机敲一下”的那段代码，由摄像头触发。Chunzhi Zheng 负责电路板和整体进度，Yu Shi 设计外壳，Shiyi Chen 负责传感器数据和触发逻辑。" },
       },
     ],
     decisions: [
       {
-        title: { en: 'Hand keypoints, not raw pixels', zh: '用手部关键点，而不是原始像素' },
-        body: {
-          en: 'The training pipeline extracts hand keypoints and augments them, then learns from those — a much smaller input than images, across gestures such as fist, palm, peace, like, OK and stop.',
-          zh: '训练流程先提取手部关键点并做数据增强，再用关键点训练 —— 输入比图片小得多，覆盖拳头、手掌、比耶、点赞、OK、停止等多种手势。',
-        },
+        title: { en: "Train on hand points, not photos", zh: "用手部关键点训练，不用照片" },
+        body: { en: "The pipeline pulls out hand keypoints and trains on those. It’s a much smaller input than images, and it covers fist, palm, peace, like, OK and stop.", zh: "先从画面里提取手部关键点，再拿关键点去训练。数据量比图片小很多，能认拳头、手掌、比耶、点赞、OK、停止这些手势。" },
       },
       {
-        title: { en: 'Quantise to fit the microcontroller', zh: '量化模型以适配单片机' },
-        body: {
-          en: 'The trained Keras model is converted to TensorFlow Lite with dynamic and int8 quantisation so it can run at the edge on ESP32-class hardware.',
-          zh: '训练好的 Keras 模型被转换成 TensorFlow Lite，并做动态和 int8 量化，使其能在 ESP32 级别的硬件上本地运行。',
-        },
-        tradeoff: {
-          en: 'Quantisation trades a little accuracy for size and speed.',
-          zh: '量化会牺牲少量精度，换取体积和速度。',
-        },
+        title: { en: "Shrink it to fit the chip", zh: "把模型压小，放进芯片" },
+        body: { en: "The Keras model is converted to TensorFlow Lite with int8 quantization so it can run on ESP32-class hardware.", zh: "Keras 模型转成 TensorFlow Lite，再做 int8 量化，这样才能在 ESP32 这种芯片上跑。" },
+        tradeoff: { en: "Quantizing costs a little accuracy.", zh: "量化会损失一点准确率。" },
       },
       {
-        title: { en: 'A clear, playful mapping', zh: '清晰、好玩的映射' },
-        body: {
-          en: 'Rock = one strike, paper = two, scissors = silence. Results travel board-to-board over ESP-NOW — no router needed — to the controller that drives the stepper motor.',
-          zh: '石头 = 敲一下，布 = 敲两下，剪刀 = 不响。识别结果通过 ESP-NOW 在板子之间直连传输（不需要路由器），交给驱动步进电机的控制板。',
-        },
+        title: { en: "Keep the rules simple", zh: "规则越简单越好" },
+        body: { en: "Rock is one strike, paper is two, scissors is nothing. The boards talk to each other over ESP-NOW, so there’s no router.", zh: "石头敲一下，布敲两下，剪刀不响。几块板子之间用 ESP-NOW 直接通信，不需要路由器。" },
       },
     ],
     system: [
@@ -511,133 +435,141 @@ export const projects = [
   },
 ]
 
-/** 视觉作品档案 · Visual archive (原图来自 Ksink012/Portfolio，见 docs/asset-provenance.json) */
+/** 视觉作品档案 · Visual archive（图片来源见 docs/asset-provenance.json） */
 const imgs = (id, n, start = 0) => Array.from({ length: n }, (_, i) => `/work/${id}-${i + start}.webp`)
 const visualRaw = [
-  ['alphabet', 'Alphabet', 'type', 'Typography · Book design', '字体 · 书籍设计', 6, 0, 'An exploration of letterforms, the alphabet, and the possibilities of the printed page.', '探索字形、字母与印刷页面的视觉可能性。', 'Typography.html'],
-  ['keyboard', 'Keyboard', 'photo', 'Photography · Object study', '摄影 · 物件研究', 5, 0, 'A familiar object seen again through photographic detail, contrast and composition.', '通过摄影细节、对比和构图，重新观察熟悉的键盘。', 'index.html'],
-  ['silken', 'Silken Fetters', 'book', 'Editorial · Typography', '编辑设计 · 字体', 4, 0, 'An editorial study bringing photographic texture and typographic composition into conversation.', '在摄影纹理与文字编排之间建立联系的编辑设计练习。', 'Spider.html'],
-  ['dice', 'Dice', 'image', 'Visual exploration · 3D', '视觉探索 · 三维', 7, 0, 'One subject, many visual languages: material, geometry and contrasting treatments of dice.', '同一个主题，多种视觉语言：围绕骰子的材质、几何与风格探索。', 'dice.html'],
-  ['make', 'MAKE', 'image', 'Visual communication', '视觉传达', 2, 0, 'A visual series exploring the material and expressive possibilities of the word MAKE.', '围绕 MAKE 这一文字主题，探索材质与视觉表达的可能性。', 'index.html'],
-  ['rivers', 'Rivers Flowing', 'poster', 'Poster · Visual communication', '海报 · 视觉传达', 3, 0, 'A poster series working with natural textures, image and type.', '结合自然纹理、图像和字体编排的海报系列。', 'river.html'],
-  ['empire', 'My Empire', 'poster', 'Poster design', '海报设计', 2, 0, 'Poster compositions pairing artwork imagery with a strong typographic hierarchy.', '结合艺术图像与清晰文字层级的海报编排。', 'My_Empire.html'],
-  ['collector', 'The Collector', 'book', 'Book · Visual storytelling', '书籍 · 视觉叙事', 5, 1, 'A visual sequence told across a cover and illustrated spreads.', '通过封面与连续内页展开的视觉叙事。', 'Star.html'],
-  ['how', 'How to Put an Elephant into the Fridge', 'book', 'Book design', '书籍设计', 5, 0, 'A book exploring playful visual storytelling across a sequence of pages.', '通过连续页面探索趣味视觉叙事的书籍项目。', 'LetterPress.html'],
-  ['type', 'Practice in Type', 'type', 'Typographic studies', '字体编排练习', 3, 0, 'Compositional exercises in scale, direction, rhythm and hierarchy.', '围绕大小、方向、节奏和文字层级的构图练习。', 'Don.html'],
-  ['cube', 'Cube', 'book', 'Form · Print', '形态 · 印刷', 2, 0, 'The printed page as a surface for geometric form.', '将印刷页面作为几何形态表达载体的探索。', 'Cube.html'],
-  ['photo', 'Photographic Study', 'photo', 'Photography', '摄影', 1, 0, 'A photographic work from my visual archive.', '来自个人视觉创作档案的摄影作品。', 'index.html'],
-  ['sculpture', 'Sculpture Study', 'photo', 'Objects · Fine art', '物件 · 艺术', 1, 0, 'A three-dimensional work from my material studies.', '来自材料探索的立体作品。', 'index.html'],
+  ['alphabet', 'Alphabet', 'type', 'Typography · Book design', '字体 · 书籍设计', 6, 0, 'A book built around the alphabet and letterforms.', '围绕字母和字形做的一本书。'],
+  ['keyboard', 'Keyboard', 'photo', 'Photography', '摄影', 5, 0, 'Close-up photos of a keyboard.', '拍键盘的一组近景照片。'],
+  ['silken', 'Silken Fetters', 'book', 'Editorial · Typography', '编辑设计 · 字体', 4, 0, 'Spreads mixing photo textures with type.', '把照片纹理和文字排在一起的几组跨页。'],
+  ['dice', 'Dice', 'image', 'Visual exploration · 3D', '视觉练习 · 三维', 7, 0, 'Dice, drawn and rendered seven different ways.', '同一颗骰子，七种不同的画法和渲染。'],
+  ['make', 'MAKE', 'image', 'Visual communication', '视觉传达', 2, 0, 'Two takes on the word MAKE.', '“MAKE”这个词的两种做法。'],
+  ['rivers', 'Rivers Flowing', 'poster', 'Poster', '海报', 3, 0, 'A poster series using natural textures and type.', '用自然纹理和文字做的一组海报。'],
+  ['empire', 'My Empire', 'poster', 'Poster', '海报', 2, 0, 'Posters pairing an artwork image with strong type.', '艺术图像配上分量很重的文字。'],
+  ['collector', 'The Collector', 'book', 'Book · Illustration', '书籍 · 插画', 5, 1, 'A cover and a run of illustrated spreads.', '一个封面和一组连续的插画内页。'],
+  ['how', 'How to Put an Elephant into the Fridge', 'book', 'Book design', '书籍设计', 5, 0, 'A small book that tells a silly story page by page.', '一页一页讲一个傻故事的小书。'],
+  ['type', 'Practice in Type', 'type', 'Typography', '字体', 3, 0, 'Type exercises in scale, direction and rhythm.', '关于大小、方向和节奏的排字练习。'],
+  ['cube', 'Cube', 'book', 'Form · Print', '形态 · 印刷', 2, 0, 'Geometric forms on the printed page.', '印在纸上的几何形。'],
+  ['photo', 'Photographic Study', 'photo', 'Photography', '摄影', 1, 0, 'A photograph from my archive.', '作品档案里的一张照片。'],
+  ['sculpture', 'Sculpture Study', 'photo', 'Objects', '物件', 1, 0, 'A three-dimensional piece from a materials class.', '材料课上做的一件立体作品。'],
 ]
-export const visualWorks = visualRaw.map(([id, name, kind, en, zh, n, start, dEn, dZh, page]) => ({
+export const visualWorks = visualRaw.map(([id, name, kind, en, zh, n, start, dEn, dZh]) => ({
   id,
   title: { en: name, zh: name },
   kind,
   category: { en, zh },
   description: { en: dEn, zh: dZh },
   images: imgs(id, n, start),
-  url: `https://github.com/Ksink012/Portfolio/blob/main/${page}`,
 }))
 
 export const visualKinds = [
-  { id: 'type', label: { en: 'Typography', zh: '字体' } },
-  { id: 'book', label: { en: 'Books & editorial', zh: '书籍与编辑' } },
+  { id: 'type', label: { en: 'Type', zh: '字体' } },
+  { id: 'book', label: { en: 'Books', zh: '书' } },
   { id: 'poster', label: { en: 'Posters', zh: '海报' } },
   { id: 'image', label: { en: 'Image & 3D', zh: '图像与三维' } },
   { id: 'photo', label: { en: 'Photo & objects', zh: '摄影与物件' } },
 ]
 
-/** 小工具 · Code & tools */
+/** 小工具 · Side projects */
 export const tools = [
   {
     name: 'Custom Movie Recommender',
-    kind: { en: 'AI web app · Flask', zh: 'AI 网页应用 · Flask' },
+    kind: { en: 'Web app · Flask + Gemini', zh: '网页应用 · Flask + Gemini' },
     body: {
-      en: 'Enter three favourite films; Gemini finds the common themes and suggests five more, with OMDb posters, a keyword word cloud and watchlist / not-interested lists. Built with Jialu Huang.',
-      zh: '输入三部喜欢的电影，Gemini 分析共同主题并推荐五部新片，配合 OMDb 海报、关键词词云，以及“想看 / 不感兴趣”清单。与 Jialu Huang 合作完成。',
+      en: 'Type in three movies you like and it suggests five more, with posters, a keyword cloud and a watchlist. Made with Jialu Huang.',
+      zh: '输入三部喜欢的电影，它会再推荐五部，带海报、关键词词云和“想看”清单。和 Jialu Huang 一起做的。',
     },
     stack: ['Gemini API', 'Flask', 'ECharts', 'OMDb'],
     href: 'https://github.com/YifeiL1122/CustomMediaRecommender',
   },
   {
     name: 'DuckReader',
-    kind: { en: 'Desktop tool · Python', zh: '桌面工具 · Python' },
+    kind: { en: 'Desktop app · Python', zh: '桌面应用 · Python' },
     body: {
-      en: 'A TXT reader with bookmarks, saved progress, adjustable type and line spacing, and a distraction-free transparent reading mode. tkinter and PyQt6 versions.',
-      zh: '支持书签、阅读进度保存、字号与行距调整的 TXT 阅读器，带隐藏界面的透明阅读模式；有 tkinter 和 PyQt6 两个版本。',
+      en: 'A plain TXT reader with bookmarks and saved progress. It has a see-through mode so the window doesn’t get in the way.',
+      zh: '一个简单的 TXT 阅读器，能加书签、记进度，还有一个半透明模式，读的时候窗口不碍事。',
     },
-    stack: ['Python', 'PyQt6', 'Desktop UX'],
+    stack: ['Python', 'PyQt6'],
     href: 'https://github.com/YifeiL1122/DuckReader',
   },
   {
     name: 'Duckcup',
-    kind: { en: 'Interactive system · React', zh: '交互系统 · React' },
+    kind: { en: 'Web app · React', zh: '网页应用 · React' },
     body: {
-      en: 'A tabletop-game companion for building characters, tracking status effects and organising notes and maps. Multi-group and victory systems are still in progress.',
-      zh: '桌游辅助工具：构建角色、追踪状态效果、整理笔记与地图。多组与胜利系统仍在开发中。',
+      en: 'A helper for tabletop games: character sheets, status effects, notes and maps. Still unfinished.',
+      zh: '跑团用的辅助工具：角色卡、状态效果、笔记和地图，还没做完。',
     },
-    stack: ['React', 'TypeScript', 'Zustand', 'Tailwind'],
+    stack: ['React', 'TypeScript', 'Zustand'],
     href: 'https://github.com/YifeiL1122/Duckcup',
   },
 ]
 
-/** 能力 · Capabilities */
+/** 能力 · What I do */
 export const capabilities = [
   {
     no: '01',
-    title: { en: 'UI/UX & service design', zh: 'UI/UX 与服务设计' },
+    title: { en: 'UI/UX design', zh: 'UI/UX 设计' },
     body: {
-      en: 'User flows across several roles, merchant-facing interfaces and dashboards that turn complex inputs into clear feedback.',
-      zh: '跨多个角色的用户流程、面向商家的界面，以及把复杂输入变成清晰反馈的看板。',
+      en: 'User flows, wireframes and the actual screens. I care a lot about what each person in a system needs to see.',
+      zh: '用户流程、线框图和具体界面。我比较在意一个系统里，每种角色分别需要看到什么。',
     },
-    tools: ['Figma', 'FigJam', 'User flows', 'Prototyping'],
+    tools: ['Figma', 'FigJam', 'Prototyping'],
   },
   {
     no: '02',
-    title: { en: 'Visual communication', zh: '视觉传达' },
+    title: { en: 'Visual design', zh: '视觉设计' },
     body: {
-      en: 'Typography, book and editorial design, posters, photography and product visuals.',
-      zh: '字体、书籍与编辑设计、海报、摄影与产品视觉。',
+      en: 'Type, layout, books, posters and product catalogs.',
+      zh: '字体、排版、书、海报和产品目录。',
     },
-    tools: ['InDesign', 'Illustrator', 'Photoshop', 'Typography'],
+    tools: ['InDesign', 'Illustrator', 'Photoshop'],
   },
   {
     no: '03',
-    title: { en: 'Creative technology', zh: '创意技术' },
+    title: { en: 'Code & hardware', zh: '代码和硬件' },
     body: {
-      en: 'Front-end prototypes, AI-powered web tools, and physical computing with microcontrollers, sensors, on-device ML and custom PCBs.',
-      zh: '前端原型、AI 网页工具，以及基于单片机、传感器、端侧机器学习和自制 PCB 的硬件交互。',
+      en: 'React prototypes, small Python tools, and ESP32 projects with sensors and custom circuit boards.',
+      zh: 'React 原型、Python 小工具，还有带传感器和自制电路板的 ESP32 项目。',
     },
-    tools: ['React', 'Python', 'ESP32', 'TensorFlow Lite', 'KiCad'],
+    tools: ['React', 'Python', 'ESP32', 'KiCad'],
   },
 ]
 
-/** 经历 · Experience — TODO: 核对并补充 */
+/** 经历 · Experience — TODO: 核对 */
 export const experience = [
-  {
-    period: '2025 — 2026',
-    org: { en: 'T-Mobile × student team', zh: 'T-Mobile × 学生团队' },
-    role: { en: 'UI/UX designer', zh: 'UI/UX 设计' },
-    note: {
-      en: 'User-flow mapping, Bidding UX and the merchant dashboard for a 5G-gateway local advertising service.',
-      zh: '为 5G 网关本地广告服务梳理用户流程，负责竞价体验与商家看板。',
-    },
-  },
   {
     period: '2025 — Now',
     org: { en: 'Rapid-diagnostics brand', zh: '快速检测品牌' }, // TODO: 公司名
-    role: { en: 'Graphic & product designer', zh: '平面与产品视觉设计' },
+    role: { en: 'UI/UX Designer', zh: 'UI/UX 设计师' },
     note: {
-      en: 'Product catalogs, packaging, marketplace listings and marketing visuals.',
-      zh: '产品目录、包装、电商详情页与营销视觉。',
+      en: 'Product catalogs, packaging, online store listings and other product visuals.',
+      zh: '产品目录、包装、电商详情页，还有其他产品视觉。',
+    },
+  },
+  {
+    period: '2025 — 2026',
+    org: { en: 'T-Mobile (student team)', zh: 'T-Mobile（学生团队）' },
+    role: { en: 'UI/UX Designer', zh: 'UI/UX 设计师' },
+    note: {
+      en: 'Bidding flow and merchant dashboard for an ad service on 5G home gateways.',
+      zh: '5G 家庭网关广告服务的竞价流程和商家后台。',
     },
   },
   {
     period: '—', // TODO: 入学–毕业年份
-    org: { en: 'University of Washington · GIX', zh: '华盛顿大学 · GIX' }, // TODO: 确认学位与年份
+    org: { en: 'University of Washington · GIX', zh: '华盛顿大学 · GIX' },
     role: { en: 'Technology Innovation', zh: '科技创新' },
     note: {
-      en: 'TECHIN coursework in physical computing, prototyping and product development.',
-      zh: 'TECHIN 系列课程：硬件交互、原型制作与产品开发。',
+      en: 'TECHIN courses in physical computing and prototyping.',
+      zh: 'TECHIN 系列课程，主要是硬件交互和原型制作。',
+    },
+  },
+  {
+    period: '2020 — 2024',
+    org: { en: 'School of the Art Institute of Chicago', zh: '芝加哥艺术学院（SAIC）' },
+    role: { en: 'BFA, Visual Communication', zh: '视觉传达 本科' }, // TODO: 确认学位名称
+    note: {
+      en: 'Mostly books, typography and posters.',
+      zh: '那几年主要在做书、字体和海报。',
     },
   },
 ]
@@ -646,18 +578,18 @@ export const experience = [
 export const about = {
   paragraphs: [
     {
-      en: 'I’m Suzy — a visual designer and a hands-on builder. My work spans UI/UX, visual communication and creative technology.',
-      zh: '我是 Suzy —— 做视觉设计，也喜欢动手实现。我的工作横跨 UI/UX、视觉传达与创意技术。',
+      en: 'I studied Visual Communication at the School of the Art Institute of Chicago, where I spent most of my time on books, type and posters.',
+      zh: '本科在芝加哥艺术学院读视觉传达，那几年大部分时间都在做书、字体和海报。',
     },
     {
-      en: 'My archive holds books, typography, posters and photography. Alongside it I build small tools and devices to find out how an interface really works once it is in someone’s hands.',
-      zh: '我的作品档案里有书籍、字体、海报和摄影；同时我也做小工具和小设备，去看一个界面真正到了用户手里会怎样。',
+      en: 'Later I started writing code and building small hardware, mostly because I wanted to know what happens to a design after it’s handed off. Now I work mainly in UI/UX, and I still do print work.',
+      zh: '后来开始写代码、做点小硬件，主要是想知道设计稿交出去以后会变成什么样。现在主要做 UI/UX，印刷类的东西也一直在做。',
     },
   ],
   principles: [
-    { title: { en: 'Clarity first', zh: '清晰优先' }, body: { en: 'If it needs explaining, it needs redesigning.', zh: '需要解释的设计，就需要重新设计。' } },
-    { title: { en: 'Make it to understand it', zh: '做出来才算想明白' }, body: { en: 'A prototype in hand beats a perfect plan on paper.', zh: '一个能拿在手里的原型，胜过纸上完美的方案。' } },
-    { title: { en: 'Honest about ownership', zh: '坦诚说明分工' }, body: { en: 'Team work stays team work; I say exactly what I did.', zh: '团队成果归团队，我只讲清楚自己做了什么。' } },
+    { title: { en: 'Sketch first', zh: '先画草图' }, body: { en: 'Paper is faster than Figma for the first ten ideas.', zh: '前十个想法，纸比 Figma 快。' } },
+    { title: { en: 'Make a rough version early', zh: '早点做个粗糙能用的' }, body: { en: 'Something you can click answers questions a mockup can’t.', zh: '能点的原型，比好看的效果图更能说明问题。' } },
+    { title: { en: 'Say who did what', zh: '分工说清楚' }, body: { en: 'On team projects I’ll tell you exactly which part was mine.', zh: '团队项目里哪部分是我做的，我会直接说清楚。' } },
   ],
 }
 
