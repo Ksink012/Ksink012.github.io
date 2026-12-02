@@ -538,7 +538,7 @@ export const capabilities = [
 export const experience = [
   {
     period: '2025 — Now',
-    org: { en: 'Rapid-diagnostics brand', zh: '快速检测品牌' }, // TODO: 公司名
+    org: { en: 'In-house, medical diagnostics', zh: '医疗检测公司（在职）' },
     role: { en: 'UI/UX Designer', zh: 'UI/UX 设计师' },
     note: {
       en: 'Product catalogs, packaging, online store listings and other product visuals.',
@@ -555,7 +555,7 @@ export const experience = [
     },
   },
   {
-    period: '—', // TODO: 入学–毕业年份
+    period: '2024 — 2026',
     org: { en: 'University of Washington · Global Innovation Exchange (GIX)', zh: '华盛顿大学 · 全球创新学院（GIX）' },
     role: { en: 'MS, Technology Innovation', zh: '科技创新 硕士' },
     note: {
