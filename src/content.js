@@ -19,7 +19,7 @@ export const site = {
   location: { en: 'Seattle area', zh: '西雅图地区' }, // TODO: 确认城市
   availability: { en: 'Looking for UI/UX roles', zh: '在找 UI/UX 的工作' },
   socials: [
-    { label: 'LinkedIn', href: '' }, // TODO: 填上 LinkedIn 链接后才会显示
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/yifei-liu-38a7b8266' },
     { label: 'GitHub', href: 'https://github.com/YifeiL1122' },
     { label: 'Résumé', href: '' }, // TODO
   ],
@@ -556,11 +556,11 @@ export const experience = [
   },
   {
     period: '—', // TODO: 入学–毕业年份
-    org: { en: 'University of Washington · GIX', zh: '华盛顿大学 · GIX' },
-    role: { en: 'Technology Innovation', zh: '科技创新' },
+    org: { en: 'University of Washington · Global Innovation Exchange (GIX)', zh: '华盛顿大学 · 全球创新学院（GIX）' },
+    role: { en: 'MS, Technology Innovation', zh: '科技创新 硕士' },
     note: {
-      en: 'TECHIN courses in physical computing and prototyping.',
-      zh: 'TECHIN 系列课程，主要是硬件交互和原型制作。',
+      en: 'Grad school. Mostly hardware, prototyping and team projects with industry partners.',
+      zh: '研究生。主要做硬件、原型，还有和企业合作的团队项目。',
     },
   },
   {
